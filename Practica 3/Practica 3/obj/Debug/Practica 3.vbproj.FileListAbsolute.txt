@@ -1,0 +1,12 @@
+C:\SANTIAGO 24969\Practica 3\Practica 3\bin\Debug\Practica 3.exe.config
+C:\SANTIAGO 24969\Practica 3\Practica 3\bin\Debug\Practica 3.exe
+C:\SANTIAGO 24969\Practica 3\Practica 3\bin\Debug\Practica 3.pdb
+C:\SANTIAGO 24969\Practica 3\Practica 3\bin\Debug\Practica 3.xml
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica 3.vbprojAssemblyReference.cache
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica_3.Form1.resources
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica_3.Resources.resources
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica 3.vbproj.GenerateResource.cache
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica 3.vbproj.CoreCompileInputs.cache
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica 3.exe
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica 3.xml
+C:\SANTIAGO 24969\Practica 3\Practica 3\obj\Debug\Practica 3.pdb
